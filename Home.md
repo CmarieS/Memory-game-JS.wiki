@@ -8,6 +8,6 @@
 ## Lancer le projet : 
 * php -S localhost:XXXX
 
-Amélioration(s):
+## Amélioration(s):
 
 * Intégration d'une Api pour le stockage des images
