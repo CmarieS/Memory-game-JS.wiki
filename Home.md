@@ -1,2 +1,9 @@
-Lancer le projet : 
-php -S localhost:XXXX
+# Pour ce projet:
+
+## But recherché:
+
+* Créer un jeu en enrichissant mes connaissances sur javascript
+
+
+## Lancer le projet : 
+* php -S localhost:XXXX
