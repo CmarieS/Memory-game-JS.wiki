@@ -4,6 +4,11 @@
 
 * Créer un jeu en enrichissant mes connaissances sur javascript
 
+## Outils utilisés:
+
+Visual Studio Code
+
+
 
 ## Lancer le projet : 
 * php -S localhost:XXXX
