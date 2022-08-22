@@ -1,1 +1,55 @@
-.
+Git Fetch -> Celle-ci va télécharger le contenu distant, mais non pas mettre à jour l'état courant de votre dépôt local
+
+Git Pull -> Celle-ci va télécharger le contenu distant et mettre à jour l'état courant de votre dépôt local
+
+Git merge
+Git rebase -> Le rebasage consiste à déplacer vers un nouveau commit de base ou à combiner une séquence de commits
+
+Abstract  ( il est possible de forcer l'extension ou la surcharge, en utilisant le mot-clé abstract ) 
+
+private / protected:
+
+public :
+
+- Est accessible dans la class
+- Peut être accessible depuis une autre class du package ou elle se trouve.
+- Peut être accessible depuis n'importe quelle class extérieur au package.
+
+protected :
+
+- Est accessible dans la class
+- Peut-être accessible depuis une autre class du package ou elle se trouve.
+- Accessible depuis les classes héritées de celle-ci.
+- N'est pas accessible depuis n'importe quelle class extérieur au package.
+
+private :
+
+- est accessible dans la class
+- Ne peut pas être accessible depuis une autre class du package ou elle se trouve.
+- N'est pas accessible depuis n'importe quelle class extérieur au package.
+
+
+Modèle MVC : Modèle Vue Controller
+https://rosedienglab.defarsci.org/a-quoi-sert-une-architecture-mvc-son-fonctionnement/
+
+Modèle : un noyau de l’application qui gère les données, permet de récupérer les informations dans la base de données, de les organiser pour qu’elles puissent ensuite être traitées par le contrôleur.
+
+Contrôleur : composant responsable des prises de décision, gère la logique du code qui prend des décisions, il est l’intermédiaire entre le modèle et la vue.
+
+Vue : composant graphique de l’interface qui permet de présenter les données du modèle à l’utilisateur.
+
+
+Composer json / composer.lock : https://www.nicolas-petitjean.com/composer-json-vs-composer-lock/
+
+SPA: Simple Page Application ( Application web monopage )  https://fr.wikipedia.org/wiki/Application_web_monopage
+
+CSS 
+
+important! -> A ne pas utiliser pourquoi ? ordre de priorité ? https://www.emmanuelbeziat.com/blog/principes-du-css-poids-des-declarations/ ( poids ? ) 
+
+Media Query -> Responsive ? 
+
+Scrum 
+
+3 roles : Product Owner / Scrum Master / Développer
+
