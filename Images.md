@@ -1,3 +1,8 @@
-## Ouverture du projet
+### Ouverture du projet
 
 ![image](https://user-images.githubusercontent.com/75788595/190195834-a40824cb-2a90-4e46-bd1f-e5e0793b4d27.png)
+
+
+### Ouverture des paramètres
+
+![image](https://user-images.githubusercontent.com/75788595/190196124-aaa8f011-34e2-4a70-980c-0e6ff1fd0c00.png)
