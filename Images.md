@@ -1,9 +1,10 @@
 ## BDD non activée
 
-### Choix de plusieurs grilles
+### Choix de plusieurs grilles, images
 
 ![image](https://user-images.githubusercontent.com/75788595/190461809-65554742-ac4b-4bad-bed7-642444dabaee.png)
 
+![image](https://user-images.githubusercontent.com/75788595/190462115-aa93823c-5233-4e4c-8174-44480c7fd21d.png)
 
 ## BDD activée
 
