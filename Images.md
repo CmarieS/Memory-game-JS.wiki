@@ -1,4 +1,6 @@
-## BDD activé 
+## BDD non activée
+
+## BDD activée
 
 ### Ouverture du projet
 
@@ -9,15 +11,15 @@
 
 ![image](https://user-images.githubusercontent.com/75788595/190196124-aaa8f011-34e2-4a70-980c-0e6ff1fd0c00.png)
 
-## Sélection / lancement
+### Sélection / lancement
 
 ![image](https://user-images.githubusercontent.com/75788595/190196409-6b2017b0-f04f-4daf-b922-3b9abbf3d6d7.png)
 
-## Une paire trouvée
+### Une paire trouvée
 
 ![image](https://user-images.githubusercontent.com/75788595/190196624-e355ea28-1524-49d5-93c8-77979b463f39.png)
 
-## Bouton Images ( Ajouter / Supprimer)
+### Bouton Images ( Ajouter / Supprimer)
 
 ![image](https://user-images.githubusercontent.com/75788595/190458975-bc504329-e87d-4b4f-a56f-7248466e69b3.png)
 
