@@ -16,3 +16,8 @@
 ## Une paire trouvée
 
 ![image](https://user-images.githubusercontent.com/75788595/190196624-e355ea28-1524-49d5-93c8-77979b463f39.png)
+
+## Bouton Images ( Ajouter / Supprimer)
+
+![image](https://user-images.githubusercontent.com/75788595/190458975-bc504329-e87d-4b4f-a56f-7248466e69b3.png)
+
