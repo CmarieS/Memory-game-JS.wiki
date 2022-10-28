@@ -2,11 +2,11 @@
 
 ## But recherché:
 
-* Créer un jeu en enrichissant mes connaissances sur javascript
+* Créer un jeu en enrichissant mes connaissances sur plusieurs technologies.
 
 ## Outils utilisés:
 
-* Visual Studio Code
+* Visual Studio Code, FileZilla
 
 
 
@@ -15,7 +15,7 @@
 
 ## Amélioration(s):
 
-* Intégration d'une Api pour le stockage des images
+* V2 Amélioration graphique 
 
 ## Réalisation
 
