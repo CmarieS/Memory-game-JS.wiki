@@ -124,6 +124,7 @@ le but ? Rendre le code :
 * Testable
 * Extensible (tu changes une partie du programme et il continue de fonctionner)
 
-> CodeSniffer: Outil pour valider et corriger son code 
+## CodeSniffer: 
+> Outil pour valider et corriger son code 
 > https://les-enovateurs.com/php-codesniffer-loutil-ultime-pour-valider-et-corriger-votre-code-php
 
