@@ -101,11 +101,11 @@ OneToMany
 
 SOLID ? -> acronyme de 5 principes de programmation
 
-( 1 ) S : Single Responsibility Principle ( Une classe ne doit avoir qu'une seule et unique responsabilité ) 
-O : Open/Closed Principle
-L : Liskov’s Substitution Principle
-I : Interface Segregation Principle
-D : Dependency Inversion Principle
+1. S : Single Responsibility Principle ( Une classe ne doit avoir qu'une seule et unique responsabilité ) 
+2. O : Open/Closed Principle
+3. L : Liskov’s Substitution Principle
+4. I : Interface Segregation Principle
+5. D : Dependency Inversion Principle
 
 
 1-Image : ![image](https://user-images.githubusercontent.com/75788595/204820439-2b4a609a-860f-44fe-99be-c32f8661b82d.png)
