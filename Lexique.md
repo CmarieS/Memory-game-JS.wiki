@@ -8,8 +8,6 @@ Interface ->
 
 Design Pattern ->
 
-
-
 POO : 
 objet -> un objet est un regroupement de valeurs et de fonctions.
 
@@ -123,6 +121,10 @@ le but ? Rendre le code :
 * Maintenable
 * Testable
 * Extensible (tu changes une partie du programme et il continue de fonctionner)
+
+> Sources:
+> https://alexsoyes.com/solid/
+> https://alexsoyes.com/code-de-qualite/
 
 ## CodeSniffer: 
 > Outil pour valider et corriger son code 
