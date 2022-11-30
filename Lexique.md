@@ -45,7 +45,7 @@ méthodes -> fonctions internes à la classe
 ## énumérations ( ENUM )
 Ajouté à la version 8.1 de PHP. Cela permet aux développeurs de définir un type personnalisé, limité à un nombre discret de valeurs possible
 
-> Images:
+Images:
 > ![image](https://user-images.githubusercontent.com/75788595/204837287-79c5c4a9-69b2-46e7-9d04-b6bfd60d72df.png)
 > ![image](https://user-images.githubusercontent.com/75788595/204837326-c483fc55-454c-4844-87e9-e0a1466ade42.png)
 
