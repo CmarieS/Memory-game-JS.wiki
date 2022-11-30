@@ -99,5 +99,35 @@ OneToMany
 
 # Bonnes Practiques
 
-SOLID ? -> 
+SOLID ? -> acronyme de 5 principes de programmation
+
+( 1 ) S : Single Responsibility Principle ( Une classe ne doit avoir qu'une seule et unique responsabilité ) 
+O : Open/Closed Principle
+L : Liskov’s Substitution Principle
+I : Interface Segregation Principle
+D : Dependency Inversion Principle
+
+
+1-Image : ![image](https://user-images.githubusercontent.com/75788595/204820439-2b4a609a-860f-44fe-99be-c32f8661b82d.png)
+1) pourquoi ?
+
+* Le code est beaucoup plus clair (une classe de 1000 lignes, ce n’est pas clair).
+* Chaque fichier a désormais un rôle qui lui est propre.
+* Tout le monde peut comprendre à quoi servent les classes dans le dossier Services/User grâce à au nommage.
+* Le projet sera beaucoup plus maintenable, plus facile et agréable à faire évoluer.
+
+le but ? Rendre le code :
+* Moins bogué
+* Plus facile à lire
+* Plus logique
+* Maintenable
+* Testable
+* Extensible (tu changes une partie du programme et il continue de fonctionner)
+
+
+
+
+
+CodeSniffer: Outil pour valider et corriger son code 
+https://les-enovateurs.com/php-codesniffer-loutil-ultime-pour-valider-et-corriger-votre-code-php
 
