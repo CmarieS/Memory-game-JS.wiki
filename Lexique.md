@@ -61,10 +61,10 @@ private :
 - N'est pas accessible depuis n'importe quelle class extérieur au package.
 
 # Informations :
-Abstract: extension / Surcharge.
-Une classe abstraite est une classe qui ne va pas pouvoir être instanciée directement, c’est-à-dire qu’on ne va pas pouvoir manipuler directement.
+> Abstract: extension / Surcharge.
+> Une classe abstraite est une classe qui ne va pas pouvoir être instanciée directement, c’est-à-dire qu’on ne va pas pouvoir manipuler directement.
 
-![image](https://user-images.githubusercontent.com/75788595/204813559-dfadcb02-98c0-49c9-bd42-f4675e5cc062.png)
+> ![image](https://user-images.githubusercontent.com/75788595/204813559-dfadcb02-98c0-49c9-bd42-f4675e5cc062.png)
 
 
 ## Modèle MVC : Modèle Vue Controller
@@ -124,6 +124,6 @@ le but ? Rendre le code :
 * Testable
 * Extensible (tu changes une partie du programme et il continue de fonctionner)
 
-CodeSniffer: Outil pour valider et corriger son code 
-https://les-enovateurs.com/php-codesniffer-loutil-ultime-pour-valider-et-corriger-votre-code-php
+> CodeSniffer: Outil pour valider et corriger son code 
+> https://les-enovateurs.com/php-codesniffer-loutil-ultime-pour-valider-et-corriger-votre-code-php
 
