@@ -5,7 +5,7 @@ version actuelle : 8
 ## Trait ( apparus avec la version 5.4 )
 Mécanisme permettant de réutiliser des méthodes dans des classes indépendantes
 
-> Images utilisation Trait:
+Images utilisation Trait:
 > ![image](https://user-images.githubusercontent.com/75788595/204831748-f9a60472-e9a4-4084-9d3d-5c723f7e20cc.png)
 > ![image](https://user-images.githubusercontent.com/75788595/204832124-8ef49d8b-5b81-4d6d-916e-92c5c46f836b.png)
 > ![image](https://user-images.githubusercontent.com/75788595/204832244-03880122-88f0-4922-80d1-dd74946915c2.png)
