@@ -1,4 +1,4 @@
-# **** Git ****
+# Git
 Git Fetch -> Celle-ci va télécharger le contenu distant, mais non pas mettre à jour l'état courant de votre dépôt local
 
 Git Pull -> Celle-ci va télécharger le contenu distant et mettre à jour l'état courant de votre dépôt local
