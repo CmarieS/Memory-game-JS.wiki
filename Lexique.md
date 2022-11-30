@@ -108,7 +108,7 @@ SOLID ? -> acronyme de 5 principes de programmation
 5. D : Dependency Inversion Principle
 
 
-1-Image : ![image](https://user-images.githubusercontent.com/75788595/204820439-2b4a609a-860f-44fe-99be-c32f8661b82d.png)
+> 1-Image : ![image](https://user-images.githubusercontent.com/75788595/204820439-2b4a609a-860f-44fe-99be-c32f8661b82d.png)
 1) pourquoi ?
 
 * Le code est beaucoup plus clair (une classe de 1000 lignes, ce n’est pas clair).
@@ -123,10 +123,6 @@ le but ? Rendre le code :
 * Maintenable
 * Testable
 * Extensible (tu changes une partie du programme et il continue de fonctionner)
-
-
-
-
 
 CodeSniffer: Outil pour valider et corriger son code 
 https://les-enovateurs.com/php-codesniffer-loutil-ultime-pour-valider-et-corriger-votre-code-php
