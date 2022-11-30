@@ -2,6 +2,14 @@
 Langage de programmation orienté objet utilisé pour la création de pages web dynamiques.
 version actuelle : 8
 
+Trait ->
+
+Interface ->
+
+Design Pattern ->
+
+
+
 POO : 
 objet -> un objet est un regroupement de valeurs et de fonctions.
 
@@ -11,7 +19,17 @@ propriétés -> variables internes dans lesquelles on stocke des valeurs.
 
 méthodes -> fonctions internes à la classe
 
-"Cette nouvelle édition contient de nombreuses nouvelles fonctionnalités, notamment les enums (énumerations), les propriétés readonly (en lecture seule), la syntaxe first-class callable, les fibres (fibers), les types d’intersection ou encore l’amélioration des performances."
+énumérations -> 
+
+les propriétés readonly -> 
+
+first-class callable? ->
+
+les fibres -> 
+
+les types d'intersection -> 
+
+Améliorations des performances.
 
 # Git
 Git Fetch -> Celle-ci va télécharger le contenu distant, mais non pas mettre à jour l'état courant de votre dépôt local
@@ -43,7 +61,7 @@ private :
 - N'est pas accessible depuis n'importe quelle class extérieur au package.
 
 # Informations :
-Abstract: extension / Surcharge
+Abstract: extension / Surcharge.
 Une classe abstraite est une classe qui ne va pas pouvoir être instanciée directement, c’est-à-dire qu’on ne va pas pouvoir manipuler directement.
 
 ![image](https://user-images.githubusercontent.com/75788595/204813559-dfadcb02-98c0-49c9-bd42-f4675e5cc062.png)
@@ -72,3 +90,14 @@ Media Query -> Responsive ?
 Scrum 
 
 3 roles : Product Owner / Scrum Master / Développer
+
+# Symfony
+
+ManyToOne
+OneToMany
+
+
+# Bonnes Practiques
+
+SOLID ? -> 
+
