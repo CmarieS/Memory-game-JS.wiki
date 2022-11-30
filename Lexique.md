@@ -1,13 +1,13 @@
+# **** Git ****
 Git Fetch -> Celle-ci va télécharger le contenu distant, mais non pas mettre à jour l'état courant de votre dépôt local
 
 Git Pull -> Celle-ci va télécharger le contenu distant et mettre à jour l'état courant de votre dépôt local
 
 Git merge
+
 Git rebase -> Le rebasage consiste à déplacer vers un nouveau commit de base ou à combiner une séquence de commits
 
-Abstract  ( il est possible de forcer l'extension ou la surcharge, en utilisant le mot-clé abstract ) 
-
-private / protected:
+# private / protected:
 
 public :
 
@@ -29,7 +29,10 @@ private :
 - N'est pas accessible depuis n'importe quelle class extérieur au package.
 
 
-Modèle MVC : Modèle Vue Controller
+# Informations :
+Abstract  ( il est possible de forcer l'extension ou la surcharge, en utilisant le mot-clé abstract ) 
+
+## Modèle MVC : Modèle Vue Controller
 https://rosedienglab.defarsci.org/a-quoi-sert-une-architecture-mvc-son-fonctionnement/
 
 Modèle : un noyau de l’application qui gère les données, permet de récupérer les informations dans la base de données, de les organiser pour qu’elles puissent ensuite être traitées par le contrôleur.
