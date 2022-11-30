@@ -52,7 +52,7 @@ Images:
 ## Le modificateur de propriété readonly
 Maintenant on empêche la modification de la propriété après l'initialisation ( si on ajoute readonly a notre variable ) 
 
-> Image exemple: 
+Image exemple: 
 > ![image](https://user-images.githubusercontent.com/75788595/204841549-b3e67335-64f3-4476-bc52-234f30c29f28.png)
 
 ## array_is_list
