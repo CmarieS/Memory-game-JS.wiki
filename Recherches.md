@@ -134,8 +134,14 @@ Scrum 3 roles:
 
 # Symfony
 
-ManyToOne
-OneToMany
+Doctrine Relation
+
+ManyToOne / OneToMany
+
+ManyToMany
+
+> Source(s)
+> https://symfony.com/doc/current/doctrine/associations.html
 
 # Bonnes Practiques
 
