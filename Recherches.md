@@ -195,3 +195,6 @@ Cross Join
 Union Join -> permet de créer une table unique qui réunit toutes les données des deux tables. A la différence d'un full , la table finale n'a pas de doublons.
 
 Self
+
+> Sources
+> https://www.data-bird.co/sql/jointures-sql
