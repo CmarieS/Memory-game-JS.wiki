@@ -134,7 +134,7 @@ Scrum 3 roles:
 
 # Symfony
 
-Doctrine Relation
+Doctrine Relation ( ORM ) 
 
 ManyToOne / OneToMany
 
