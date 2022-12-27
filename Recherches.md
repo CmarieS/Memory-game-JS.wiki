@@ -172,3 +172,26 @@ le but ? Rendre le code :
 > Outil pour valider et corriger son code 
 > https://les-enovateurs.com/php-codesniffer-loutil-ultime-pour-valider-et-corriger-votre-code-php
 
+## SQL
+
+### Jointures
+
+Inner Join -> jointure interne , retourne les enregistrements quand la condition est vrai dans les 2 tables. ( intersection de 2 ensembles ) 
+
+Left Join -> jointure externe , retourne tous les enregistrements de la table de gauche ( A + intersection ) 
+
+Right Join -> jointure externe, retourne tous les enregistrements de la table de droite ( B + intersection ) 
+
+( petit + ) Si on ne veut pas l'intersection il suffit de faire un where table.secondaire is null 
+
+Full Join -> Prend tous tant que la condition est correcte
+
+(petit + ) On peut faire un full sans l'intersection, possibilité d'ajouter un where et un or  ( where sur A is null et Or sur B is null ) 
+
+Natural Join -> permet de joindre deux tables à condition qu'il existe deux colonnes qui portent le même nom . Elle a la particularité de ne pas utiliser la clause ON
+
+Cross Join
+
+Union Join -> permet de créer une table unique qui réunit toutes les données des deux tables. A la différence d'un full , la table finale n'a pas de doublons.
+
+Self
